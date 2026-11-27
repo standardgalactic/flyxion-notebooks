@@ -1,10 +1,12 @@
 # Flyxion Notebooks
 
-*Computational investigations by Flyxion.*
+Computational investigations by Flyxion.
 
-This project brings together computational notebooks developed across a collection of independent research repositories. Inspired by the notebook anthology format of Peter Norvig’s Pytudes, it organizes experiments, simulations, mathematical demonstrations, and executable companions to theoretical writing into a single browsable collection.
+This project brings together computational notebooks developed across a collection of independent research repositories, organizing experiments, simulations, mathematical demonstrations, and executable companions to theoretical writing into a unified, browsable research collection.
 
-The notebooks range from recreational mathematics and generative visualization to field theory, cosmology, active inference, computational economics, and process-native computing. Many are exploratory or pedagogical models rather than empirically validated results.
+The notebooks span recreational mathematics, generative visualization, field theory, cosmology, active inference, computational economics, and process-native computing. They serve variously as instruments of mathematical exploration, pedagogical demonstrations, numerical investigations, and computational articulations of theoretical frameworks.
+
+Many of these notebooks are exploratory rather than empirically validated, reflecting different stages of investigation, from preliminary conjectures and illustrative models to more developed computational experiments.
 
 [Browse the interactive catalogue](https://standardgalactic.github.io/flyxion-notebooks/) · [Machine-readable inventory](notebooks.json) · [Companion textual corpus](https://github.com/standardgalactic/flyxion-corpus)
 
