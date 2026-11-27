@@ -1,0 +1,15 @@
+
+# Repository discovery and extraction caches
+cache/
+reports/
+
+# Private editorial interface
+review.html
+
+# Temporary files
+*.bak
+*.tmp
+__pycache__/
+/cache/
+/reports/
+/review.html
