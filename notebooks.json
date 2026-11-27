@@ -1601,7 +1601,7 @@
     "last_commit_date": "2025-11-06T21:46:22-04:00",
     "last_author": "standardgalactic",
     "last_commit": "67c41d4494a4050457c577a359864c8783d1da55",
-    "revision": "b2513ee25d8df86b7e61dacd1a48753c431376aa",
+    "revision": "0db12e786bc4991735754176ee2e01aa95abb546",
     "shallow_history": false,
     "stale_revision": false,
     "language": "python",
@@ -1611,7 +1611,7 @@
     "bytes": 3241,
     "sha256": "cca7d8be3d4a5843f5b4730aaed994d4ad56482b31009376bff6f1cf7f84c57d",
     "normalized_sha256": "f3c43d954a261d27e660f13a76c2a372f2bf36da33f2d9af8b89ef8c1a950a49",
-    "url": "https://github.com/standardgalactic/research-projects/blob/b2513ee25d8df86b7e61dacd1a48753c431376aa/rsvp-analysis-suite/experiments/cosmo_validation.ipynb",
+    "url": "https://github.com/standardgalactic/research-projects/blob/0db12e786bc4991735754176ee2e01aa95abb546/rsvp-analysis-suite/experiments/cosmo_validation.ipynb",
     "provenance": [
       {
         "repository": "standardgalactic/research-projects",

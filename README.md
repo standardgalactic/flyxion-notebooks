@@ -281,7 +281,7 @@ Unified experimental notebook. Each section is self-contained. Run cells top-to-
 
 ## 08. Cosmology and Quantum Gravity
 
-**[Cosmology Validation Demo](https://github.com/standardgalactic/research-projects/blob/b2513ee25d8df86b7e61dacd1a48753c431376aa/rsvp-analysis-suite/experiments/cosmo_validation.ipynb)** (2025)
+**[Cosmology Validation Demo](https://github.com/standardgalactic/research-projects/blob/0db12e786bc4991735754176ee2e01aa95abb546/rsvp-analysis-suite/experiments/cosmo_validation.ipynb)** (2025)
 
 *standardgalactic/research-projects · python*
 
