@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "default_status": "original",
+  "repositories": {
+    "standardgalactic/public_repo": {
+      "status": "reference"
+    },
+    "standardgalactic/pysesh": {
+      "status": "reference"
+    },
+    "standardgalactic/isingmodel-17": {
+      "status": "reference"
+    },
+    "standardgalactic/wine-quality": {
+      "status": "reference"
+    },
+    "standardgalactic/dino-name-tweetbot": {
+      "status": "reference"
+    },
+    "standardgalactic/learning-julia": {
+      "status": "reference"
+    }
+  },
+  "notebooks": {
+    "standardgalactic/academizer/Possibility Space.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/standardgalactic.github.io/cistercian-numbers.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/kitbash/music-theory/mus_spke_ds.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/technobabble/Fourier Analysis.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/xanadu/Riemann Horn Torus.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/abraxas/Rubber Ball Experiment.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/calculus/calculus_unified_geometry.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/abraxas/freshprompt.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/academizer/text-processing.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/technobabble/Extract-first-page.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/alphabet/mindmap.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/wolf/shapes.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/agora/vorticon-vision.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/xanadu/gpt-illustrations.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/substrate/triangle-nodes.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/alphabet/Interpolated letters.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/alphabet/Phase Vorticity.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/technobabble/Ising Sync Visualisation.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/rsvp-analysis-suite/experiments/entropy_stress.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/rsvp-analysis-suite/experiments/spectral_coherence.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/workspace/gradient_regularized_scalar_fluid_growth.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/workspace/scalar_irruption_empirical_predictions.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/workspace/spinodal_decomposition_cahn_hilliard.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/gamma-waves/notebooks/RSVP Visuals.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/gamma-waves/notebooks/RSVP_Field_Simulator_Interactive.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/paracosm/supplementary/RSVP_Explorations.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/recursive-agency/rsvp_experimental_dashboard.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/recursive-agency/rsvp_geometric_diagnostics.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/recursive-agency/rsvp_pde_field_simulator.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/recursive-agency/rsvp_semantic_flow.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/recursive-agency/rsvp_tools_advanced_demo.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/recursive-agency/rsvp_tools_demo.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/rsvp-analysis-suite/experiments/neuro_validation.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/rsvp-analysis-suite/experiments/parameter_sweep.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/rsvp_entropy_fields_demo.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/to_process/rsvp_monograph_bundle/simulations/rsvp_simulations.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/to_process/RSVP_simulations.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/spherepop/RSVP Simulations.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/notebooks/rsvp_field_laboratory.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/RSVP-Monograph/rsvp_experiments.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/RSVP-Monograph/rsvp_extended_experiments.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/rsvp-lab/notebooks/rsvp_field_laboratory.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/rsvp-analysis-suite/experiments/cosmo_validation.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/kitbash/asymptotic_safety_prerequisites_notebook.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/kitbash/asymptotic_safety_rg_notebook.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/kitbash/asymptotic_safety_research_notebook.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/antivenom/active-inference/surprise-minimization-experiment-01.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/antivenom/active-inference/surprise-minimization-experiment-02.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/active-inference/Unified_Control_Demonstrations.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/active-inference/unified_control_extended.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/active-inference/Unified_Control_Math_Validation.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/active-inference/unified_control_rigorous.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/active-inference/unified_control_test.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/antivenom/useless_work_blockchain_illustrations.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/decelerationism/decelerationist-agenda.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/recursive-agency/Aiyagari_DeepLearning_Solver.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/recursive-agency/Aiyagari_RSVP_Endogenous_GE.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/yarncrawler/simulations/Stigmergic Berms.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/ecological-models/long-horizon-simulations.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/library/intersubjectivity-collapse.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/alphabet/epistemology/epistemic_coherence_notebook.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/persistent-distinctions/notebooks/01_introduction.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/persistent-distinctions/notebooks/02_baseline_model.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/persistent-distinctions/notebooks/03_distinctions_principle.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/persistent-distinctions/notebooks/04_experiments.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/persistent-distinctions/notebooks/05_results_summary.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/spherepop/Spherepop_Trust_Hysteresis.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/spherepop/notebooks/spherepop_full.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/spherepop/notebooks/spherepop_full_layered.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/spherepop/notebooks/spherepop_notebook_draft_00.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/spherepop/notebooks/spherepop_playground.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/spherepop/notebooks/spherepop_playground_draft_01.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/spherepop/notebooks/spherepop_playground_draft_02.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/spherepop/notebooks/spherepop_playground_draft_03.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/spherepop/notebooks/spherepop_reference.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/spherepop/notebooks/spherepop_reference_extended.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/standardgalactic/GBSH-proxy-navigation.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/blind-spots/temporal-systems.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/cliodynamics/hall-of-monitors-explorations.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/memory/continuation-laboratory.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/bash-functions/labs/flash-reluctance-laboratory/flash_reluctance_laboratory.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/bash-functions/labs/magnetic-fluidic-mathematics/magnetic_fluidic_computing_lab.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/codespace/notebooks/image-classifier.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/codespace/notebooks/matplotlib.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/codespace/notebooks/population.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/RSVP-Monograph/Admissible_AutoML_GA_PSO.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/antivenom/RSVP_Concepts_Demo.ipynb": {
+      "status": "original"
+    },
+    "standardgalactic/research-projects/recursive-agency/Aiyagari_DeepLearning_Solver_FULL.ipynb": {
+      "status": "original"
+    }
+  }
+}
